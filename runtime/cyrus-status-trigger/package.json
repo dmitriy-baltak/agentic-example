@@ -1,0 +1,11 @@
+{
+  "name": "cyrus-status-trigger",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Listens to Linear webhooks; when a ticket assigned to Cyrus transitions to Plan Approved or Verify Failed, posts an @mention comment to fire Cyrus's inbox-notification webhook.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}

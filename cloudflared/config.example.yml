@@ -1,0 +1,12 @@
+# Cloudflare Tunnel config — only needed for path 3b in SETUP.md.
+# Copy to ~/.cloudflared/config.yml and fill in your tunnel UUID.
+# Skip this file entirely if you used path 3a (CLOUDFLARE_TOKEN approach).
+
+tunnel: TODO-your-tunnel-uuid
+credentials-file: /Users/TODO-you/.cloudflared/TODO-your-tunnel-uuid.json
+
+ingress:
+  - hostname: cyrus.TODO-your-cloudflare-domain.com
+    service: http://localhost:3456
+  # Catch-all (mandatory per Cloudflare ingress config rules)
+  - service: http_status:404

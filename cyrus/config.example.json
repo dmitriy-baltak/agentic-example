@@ -1,0 +1,57 @@
+{
+  "global_setup_script": "/Users/TODO-you/.veed-agent/cyrus-setup.sh",
+  "repositories": [
+    {
+      "id": "TODO-be-repo-id",
+      "name": "agentic-example-demo-be",
+      "repositoryPath": "/Users/TODO-you/Projects/agentic-example-demo-be",
+      "baseBranch": "main",
+      "githubUrl": "https://github.com/TODO-your-org/agentic-example-demo-be",
+      "workspaceBaseDir": "/Users/TODO-you/cyrus-worktrees/agentic-example-demo-be",
+      "isActive": true,
+      "linearWorkspaceId": "TODO-your-linear-workspace-uuid",
+      "allowedTools": [
+        "Read",
+        "Edit",
+        "Write",
+        "Bash(git:*)",
+        "Bash(gh:*)",
+        "Bash(npm:*)",
+        "Bash(npx:*)",
+        "Task",
+        "WebFetch",
+        "Grep",
+        "Glob",
+        "mcp__linear"
+      ],
+      "teamKeys": ["TODO-AGENTIC"],
+      "routingLabels": ["routing:be"]
+    },
+    {
+      "id": "TODO-fe-repo-id",
+      "name": "agentic-example-demo-fe",
+      "repositoryPath": "/Users/TODO-you/Projects/agentic-example-demo-fe",
+      "baseBranch": "main",
+      "githubUrl": "https://github.com/TODO-your-org/agentic-example-demo-fe",
+      "workspaceBaseDir": "/Users/TODO-you/cyrus-worktrees/agentic-example-demo-fe",
+      "isActive": true,
+      "linearWorkspaceId": "TODO-your-linear-workspace-uuid",
+      "allowedTools": [
+        "Read",
+        "Edit",
+        "Write",
+        "Bash(git:*)",
+        "Bash(gh:*)",
+        "Bash(npm:*)",
+        "Bash(npx:*)",
+        "Task",
+        "WebFetch",
+        "Grep",
+        "Glob",
+        "mcp__linear"
+      ],
+      "teamKeys": ["TODO-AGENTIC"],
+      "routingLabels": ["routing:fe"]
+    }
+  ]
+}

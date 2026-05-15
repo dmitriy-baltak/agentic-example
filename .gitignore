@@ -1,0 +1,6 @@
+.env.local
+.config.local.json
+.demo-state.json
+.DS_Store
+node_modules/
+package-lock.json
